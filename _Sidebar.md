@@ -1,32 +1,32 @@
   * [Introduction](Introduction.md)
-  * [RequirementsAndInstallation Requirements and installation]
-  * [OpeningLogs Opening logs]
-   * [LocalAndRemote Local and remote file systems]
-   * [ListeningOnSocket Listening on socket]
-   * [SocketHubAppender Connect to Log4j SocketHubAppender]
-   * [ImportUsingHttpAndDnd Importing from Http/Https using drag and drop]
-   * [SftpAuthPubKey SFTP private key authorization]
-  * [LogParser Log parsers]
-   * [IncludedLogParsers Included log parsers]
-   * [Log4jPatternLayout Log4j PatternLayout]
-  * [SearchEvents Searching for events]
-  * [MarkingEvents Marking events]
-    * [CreatingStringOrRegularExpressionMarkers String/Regex markers]
+  * [Requirements and installation](RequirementsAndInstallation.md)
+  * [Opening logs](OpeningLogs.md)
+   * [Local and remote file systems](LocalAndRemote.md)
+   * [Listening on socket](ListeningOnSocket.md)
+   * [Connect to Log4j SocketHubAppender](SocketHubAppender.md)
+   * [Importing from Http/Https using drag and drop](ImportUsingHttpAndDnd.md)
+   * [SFTP private key authorization](SftpAuthPubKey.md)
+  * [Log parsers](LogParser.md)
+   * [Included log parsers](IncludedLogParsers.md)
+   * [Log4j PatternLayout](Log4jPatternLayout.md)
+  * [Searching for events](SearchEvents.md)
+  * [Marking events](MarkingEvents.md)
+    * [String/Regex markers](CreatingStringOrRegularExpressionMarkers.md)
   * [Notes](Notes.md)
   * [Filters](Filters.md)
-  * [LogEventMessageDetailFormatterAndColorizer Log events message detail formatters and colorizers]
-  * [JumpToCode Jump to code - Integration with IDE]
-  * [SavingLoadingLogInvestigation Saving and loading log investigation]
+  * [Log events message detail formatters and colorizers](LogEventMessageDetailFormatterAndColorizer.md)
+  * [Jump to code - Integration with IDE](JumpToCode.md)
+  * [Saving and loading log investigation](SavingLoadingLogInvestigation.md)
   * [HotKeys](HotKeys.md)
-  * [BatchProcessing Batch processing]
+  * [Batch processing](BatchProcessing.md)
   * [DevelopingPlugins](DevelopingPlugins.md)
-   * [ImplementingAutomaticLogMarker Custom marker - Java code]
-   * [ImplementingLogFilter Implementing custom filters]
-   * [ImplementLogImporter Implementing custom log importer]
-   * [ImplementingMessageFormatter Implementing custom message formatter]
-   * [ImplementingMessageColorizer Implementing custom message colorizer]
-  * [ExperimentalFeatures Experimental features]
+   * [Custom marker - Java code](ImplementingAutomaticLogMarker.md)
+   * [Implementing custom filters](ImplementingLogFilter.md)
+   * [Implementing custom log importer](ImplementLogImporter.md)
+   * [Implementing custom message formatter](ImplementingMessageFormatter.md)
+   * [Implementing custom message colorizer](ImplementingMessageColorizer.md)
+  * [Experimental features](ExperimentalFeatures.md)
   * [Limitations](Limitations.md)
   * [Video](Video.md)
-  * [UsedBy Used by]
+  * [Used by](UsedBy.md)
   * [DonateAndDonors](DonateAndDonors.md)
