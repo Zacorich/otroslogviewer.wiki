@@ -1,4 +1,4 @@
-  * [Introduction](Introduction)
+  * [Introduction](home)
   * [Requirements and installation](RequirementsAndInstallation)
   * [Opening logs](OpeningLogs)
    * [Local and remote file systems](LocalAndRemote)
