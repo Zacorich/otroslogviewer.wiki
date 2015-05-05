@@ -17,7 +17,8 @@ On screenshot below is shown how IDEA Intellij performs jump to code (yellow lin
 
 # How to install integration with [Eclipse](https://www.eclipse.org/)
 
-OtrosLogViewer Eclipse plugin can be installed using this update site: [https://raw.githubusercontent.com/k0ner/OtrosLogViewerEclipsePlugin/master/eu.tendera.otros.updatesite/site.xml][https://raw.githubusercontent.com/k0ner/OtrosLogViewerEclipsePlugin/master/eu.tendera.otros.updatesite/site.xml].   1. In Eclipse menu "Help" select "Install New Software".
+OtrosLogViewer Eclipse plugin can be installed using this update site: [https://raw.githubusercontent.com/k0ner/OtrosLogViewerEclipsePlugin/master/eu.tendera.otros.updatesite/site.xml][https://raw.githubusercontent.com/k0ner/OtrosLogViewerEclipsePlugin/master/eu.tendera.otros.updatesite/site.xml].  
+   1. In Eclipse menu "Help" select "Install New Software".
    2. On "Install" dialog click "Add" button.
    3. In Name enter OLV, in Location enter https://raw.githubusercontent.com/k0ner/OtrosLogViewerEclipsePlugin/master/eu.tendera.otros.updatesite/site.xml
    4. When list of available software is downloaded, select plugin and click Next/Finish.
