@@ -9,6 +9,7 @@
   * [Log parsers](LogParser)
    * [Included log parsers](IncludedLogParsers)
    * [Log4j PatternLayout](Log4jPatternLayout)
+   * [Parsing logs in JSON format](Parsing-logs-in-JSON-format)
   * [Searching for events](SearchEvents)
   * [Marking events](MarkingEvents)
     * [String/Regex markers](CreatingStringOrRegularExpressionMarkers)
