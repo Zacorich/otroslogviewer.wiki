@@ -22,8 +22,8 @@ Your name will be listed :)
 
 
 # Credits
-| [Google](http://code.google.com/) | Source hosting |
-|:----------------------------------|:---------------|
-| [Jetbrains](http://www.jetbrains.com/) | IntelliJ license |
+  * [Google](http://code.google.com/)  Source hosting (previously)
+  * [Github](http://github.com/)  Source hosting 
+  * [Jetbrains](http://www.jetbrains.com/) IntelliJ license for open source project
 
 
