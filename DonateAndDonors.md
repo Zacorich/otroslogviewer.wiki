@@ -10,8 +10,16 @@ Using **BitCoin**: 1JYDZMysFaXv1u58susqEqX4ukdtSnLLpW
 Your name will be listed :)
 # Donors
 | [SBTronic](https://sites.google.com/a/swierczek.info/sbtronic/) |
-|:----------------------------------------------------------------|
 | ajorpheus                                                       |
+| DMYTRO SHAFRANSKYI|
+| Peter Koczan  |
+| Ilya Bystrov  |
+| Andrey Trigub |
+| Wladimir Kral |
+| Martin Olausson |
+| Dawid Koprowski |
+| Globe One |
+
 
 # Credits
 | [Google](http://code.google.com/) | Source hosting |
