@@ -1,3 +1,6 @@
+# Presentation on Geecon 2015
+[Geecon 2015 - Working with logs](https://vimeo.com/131005763)
+
 # SOAP message formatting
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=ESCa-X8l4OE' target='_blank'><img src='http://img.youtube.com/vi/ESCa-X8l4OE/0.jpg' width='840' height=480 /></a>
 
