@@ -11,7 +11,7 @@ Your name will be listed :)
 # Donors
   * [SBTronic](https://sites.google.com/a/swierczek.info/sbtronic/)
   * ajorpheus
-  * DMYTRO SHAFRANSKYI
+  * Dmytro Shafranskyi
   * Peter Koczan
   * Ilya Bystrov
   * Andrey Trigub  
