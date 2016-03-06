@@ -5,7 +5,8 @@ How to parse logs in JSON format
 # Details
 Logs can be formatted using JSON format and looks like this:
 
-`{
+`
+{
   "level": "TRACE",
   "logger": "logger0",
   "thread": "main0",
