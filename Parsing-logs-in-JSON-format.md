@@ -110,6 +110,7 @@ Logs can be formatted using JSON format and looks like this:
   "@timestamp": "2014-08-24T20:43:41.867+0000",
   "appId": "special_system4"
 }
+
 `
 
 To parse JSON format you have to define mapping from JSON XPath to log event property. In menu `Tools` select ![JSON](https://raw.githubusercontent.com/otros-systems/otroslogviewer/master/OtrosLogViewer-app/src/main/resources/img/fugue/json.png)`Show JSON pattern parser editor`, paste your logs so you can define and test mappings.
