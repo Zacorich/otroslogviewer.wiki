@@ -31,3 +31,5 @@
   * [Video](Video)
   * [Used by](UsedBy)
   * [DonateAndDonors](DonateAndDonors)
+  * Project development guidelines
+   * [Project code styling](Project-code-styling-guidelines)
